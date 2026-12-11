@@ -4,10 +4,11 @@
 
 A daily digest of what is happening in AI security, agentic AI, alignment, foundation models and medical AI — new CVEs plus fresh arXiv papers from leading researchers. Updated automatically every morning by GitHub Actions.
 
-**Latest:** [2026-12-10](feed/2026-12-10.md)
+**Latest:** [2026-12-11](feed/2026-12-11.md)
 
 ## Recent digests
 
+- [2026-12-11](feed/2026-12-11.md)
 - [2026-12-10](feed/2026-12-10.md)
 - [2026-12-09](feed/2026-12-09.md)
 - [2026-12-08](feed/2026-12-08.md)
@@ -21,7 +22,6 @@ A daily digest of what is happening in AI security, agentic AI, alignment, found
 - [2026-11-29](feed/2026-11-29.md)
 - [2026-11-28](feed/2026-11-28.md)
 - [2026-11-27](feed/2026-11-27.md)
-- [2026-11-26](feed/2026-11-26.md)
 
 ## Tracked domains
 
